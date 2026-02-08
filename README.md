@@ -2,7 +2,7 @@
 
 ## در راستای مقاومت دیجیتالی مردم ایران 🦁☀️
 
-این رپازیتوری را آماده کردیم تا با استفاده از آن بتوان از **Conduit** (سرور Matrix سبک و سریع) هم به عنوان سرور مستقل و هم پشت شبکه **Cloudflare WARP** استفاده کرد تا احتمال اتصال ایرانیان عزیز را بالا ببریم.
+این رپازیتوری را آماده کردیم تا با استفاده از آن بتوان از **Conduit** (سایفون کاندوییت) هم به عنوان سرور مستقل و هم پشت شبکه **Cloudflare WARP** استفاده کرد تا احتمال اتصال ایرانیان عزیز را بالا ببریم.
 
 ---
 
@@ -102,15 +102,6 @@ docker-compose ps
 docker-compose down
 ```
 
----
-
-## 📖 منابع و لینک‌های مفید
-
-- [Conduit - GitLab](https://gitlab.com/famedly/conduit)
-- [Matrix Protocol](https://matrix.org)
-- [Cloudflare WARP](https://developers.cloudflare.com/warp-client/)
-- [Docker Documentation](https://docs.docker.com)
-- [Element - کلاینت Matrix](https://element.io)
 
 ---
 
