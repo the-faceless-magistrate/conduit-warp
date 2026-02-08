@@ -1,0 +1,37 @@
+services:
+  warp-router:
+    image: thefacelessmagistrate/warp:20260208202230
+    container_name: warp-router
+    hostname: warp
+    cap_add:
+      - NET_ADMIN
+      - SYS_MODULE
+    devices:
+      - /dev/net/tun
+    sysctls:
+      - net.ipv4.ip_forward=1
+      - net.ipv6.conf.all.disable_ipv6=0
+    restart: always
+
+  conduit-routed:
+    image: thefacelessmagistrate/conduit:20260208202230
+    container_name: conduit-routed
+    network_mode: "service:warp-router"
+    depends_on:
+      - warp-router
+    volumes:
+      - conduit-data-routed:/home/conduit/data
+    restart: always
+    command: start -b -1 -m 1000
+
+  conduit:
+    image: thefacelessmagistrate/conduit:20260208202230
+    container_name: conduit
+    volumes:
+      - conduit-data:/home/conduit/data
+    restart: always
+    command: start -b -1 -m 1000
+
+volumes:
+  conduit-data-routed:
+  conduit-data:
